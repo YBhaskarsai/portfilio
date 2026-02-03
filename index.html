@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhaskar Sai | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        header .links a {
+            color: #38bdf8;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 10%;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #0f172a;
+            border-bottom: 2px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: #1e40af;
+        }
+
+        .card span {
+            font-size: 0.9rem;
+            color: gray;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <img src="https://raw.githubusercontent.com/YBhaskarsai/photo/main/sai%20photo.jpg"
+         alt="Bhaskar Sai"
+         class="profile-pic">
+
+    <h1>Yalagala Bhaskar Sai</h1>
+    <p>Computer Science & Engineering Student</p>
+
+    <div class="links">
+        <a href="https://www.linkedin.com/in/bhaskarsai04/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/YBhaskarsai" target="_blank">GitHub</a>
+        <a href="mailto:saibhaskar9155@gmail.com">Email</a>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a curious and motivated learner with a strong interest in
+        Cybersecurity, Ethical Hacking, and Computer Forensics.
+        I enjoy exploring how systems work, identifying vulnerabilities,
+        and securing them against real-world threats.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section>
+    <h2>Skills</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Languages</h3>
+            <p>C, C++, Java, Python</p>
+        </div>
+        <div class="card">
+            <h3>Tools & Platforms</h3>
+            <p>Kali Linux, Wireshark, Nmap</p>
+        </div>
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <p>Teamwork, Leadership, Adaptability, Communication</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>SmartBank Ultimate</h3>
+        <span>July 2025</span>
+        <p>
+            Developed a fully frontend-based banking simulation system with
+            virtual cards, QR payments, analytics dashboards, and authentication.
+        </p>
+        <p><b>Tech:</b> HTML, CSS, JavaScript, Chart.js</p>
+    </div>
+
+    <div class="card">
+        <h3>Ecosystem Protection & Restoration Platform</h3>
+        <span>May 2024</span>
+        <p>
+            Built a public awareness platform showcasing ecosystem protection
+            and restoration information with a clean UI.
+        </p>
+        <p><b>Tech:</b> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/Bharathreddy-142/ecosystem-protection" target="_blank">
+            GitHub Repository
+        </a>
+    </div>
+</section>
+
+<!-- TRAINING -->
+<section>
+    <h2>Training</h2>
+    <div class="card">
+        <h3>Data Structures & Algorithms</h3>
+        <span>June – July 2025</span>
+        <p>
+            Gained hands-on experience in core DSA concepts and solved
+            150+ problems on LeetCode focusing on optimization.
+        </p>
+    </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section>
+    <h2>Certificates</h2>
+    <ul>
+        <li>Fundamentals of Network Communication – Coursera</li>
+        <li>The Bits and Bytes of Computer Networking – Coursera</li>
+        <li>Packet Switching Networks and Algorithms – Coursera</li>
+        <li>Fundamentals of Sequence Model – Coursera</li>
+    </ul>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section>
+    <h2>Achievements</h2>
+    <p>Solved 150+ DSA problems on LeetCode</p>
+</section>
+
+<!-- EDUCATION -->
+<section>
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>B.Tech – Computer Science & Engineering</h3>
+        <p>Lovely Professional University, Punjab</p>
+        <span>2023 – Present</span>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>Sri Chaitanya Junior College, Vijayawada</p>
+        <span>2021 – 2023</span>
+    </div>
+
+    <div class="card">
+        <h3>Matriculation</h3>
+        <p>Sri Chaitanya School, Vijayawada</p>
+        <span>2020 – 2021</span>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Bhaskar Sai | Portfolio</p>
+</footer>
+
+</body>
+</html>
